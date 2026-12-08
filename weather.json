@@ -1,8 +1,8 @@
 {
   "location": "Phuket ja Phi Phi",
-  "updated_at": "2026-12-08T07:11:33.666974+00:00",
+  "updated_at": "2026-12-08T09:00:40.954061+00:00",
   "hazard_type": null,
-  "severity": "low",
+  "severity": "normal",
   "expected_timing": null,
   "precautions": null,
   "source_links": [
@@ -15,18 +15,18 @@
   ],
   "fingerprint": "phuket-weather-hourly",
   "phuket": {
-    "temperature": 33.9,
+    "temperature": 33.1,
     "weather_code": 2,
     "rain": 0.0,
-    "wind": 9.7,
-    "severity": "low"
+    "wind": 5.2,
+    "severity": "normal"
   },
   "phi_phi": {
-    "temperature": 29.8,
+    "temperature": 29.7,
     "rain": 0.0,
-    "wind": 4.6
+    "wind": 7.7
   },
-  "summary": "Phuketin ja Phi Phin sääennusteet osoittavat enimmäkseen poutaista tai hyvin vähäistä sadetta (koodit 51), eikä sääennusteessa tai sääkoodeissa ole merkkejä ukkosesta. Aallonkorkeudet ja tuulipuolet pysyvät matalina, joten meririski on vähäinen. Virallisia ja ajantasaisia varoituksia TMD:ltä tai DMR:ltä ei ole saatavilla, ja koska paikallista näyttöä tulva- ja maanvyörymäriskeille ei ole riittävästi, näiden riskien arvona käytetään null-arvoa.",
+  "summary": "Phuketin ja Phi Phin sääennusteen ja virallisten tietojen perusteella alueen sääolosuhteet ovat tällä hetkellä melko rauhalliset. Sademäärät ja todennäköisyydet pysyvät pääosin matalina, eikä merkittäviä myrsky-, tulva- tai meririskejä ole havaittavissa annetuissa tiedoissa. Ukkosriski on matala, sillä sääkoodit eivät viittaa ukkoseen.",
   "hazards": {
     "thunder": "low",
     "rain": "low",
@@ -35,46 +35,46 @@
     "sea": "low"
   },
   "hazard_details": {
-    "thunder": "Sääkoodit (wmo code) Phuketissa ja Phi Phillä ovat enimmäkseen 0-3 ja ajoittain 51, eivätkä ne sisällä ukkoseen viittaavia koodeja 95, 96 tai 99. Ukkosriski on matala.",
-    "rain": "Ennustetut sademäärät ja tunneittainen sade ovat hyvin pieniä (enimmäkseen 0.0 mm – 0.2 mm) ja säätilat viittaavat enimmäkseen pilvisyyteen tai tihkusateeseen. Saderiski on matala.",
-    "flood": "Tulvariskille ei ole riittävästi ajantasaista, paikallista näyttöä, ja yksittäiset vähäiset sadehavainnot eivät riitä tulvan päättelemiseen, joten tulvariskin arvona on käytettävä null.",
-    "landslide": "DMR-sivuston teksti ei osoita ajankohtaista ja alakohtaista varoitusta Phuketille tai Phi Phillle, ja sivuston lataus ei todista maanvyörymäriskin olevan normaali. Puuttuvan ajantasaisen ja paikallisen näytön vuoksi maanvyörymäriskin arvona on null.",
-    "sea": "Phuketin ja Phi Phin meriennusteet osoittavat hyvin matalia aallonkorkeuksia (yleensä 0.1–0.3 metriä) ja heikkoja tuulia, joten meririski on matala."
+    "thunder": "Open-Meteon sääennusteen weather_code-arvot ovat tällä hetkellä enimmäkseen 0-3 ja heikkoja sateita kuvaavia koodeja (esim. 51), eikä arvoja 95, 96 tai 99 esiinny. Ukkosen riski on siksi matala.",
+    "rain": "Ennustetut tuntikohtaiset sademäärät pysyvät pääosin olemattomina tai hyvin pieninä (alle 1 mm), joten saderiski on matala.",
+    "flood": "Tulvariskille ei ole riittävästi ajantasaista, paikallista näyttöä tai virallista varoitustietoa, eikä pelkkä yksittäinen sadehavainto riitä tulvan arviointiin. Siksi tulvan riskitasona käytetään null-arvoa.",
+    "landslide": "DMR-sivuston tekstissä tilastolukemat ovat nollissa eivätkä sisällä yksiselitteistä paikallista ja ajantasaista varoitusta Phuketiin tai Phi Phiin. Sivuston tietojen julkaisuajankohtaa tai ajantasaisuutta ei ole vahvistettu, ja järjestelmä saattaa ladata tiedot dynaamisesti. Koska ajantasaista näyttöä ei ole, maanvyörymäriskin arvona käytetään null-arvoa.",
+    "sea": "Merisään ennusteiden mukaan aallonkorkeus (wave_height) pysyy matalana (noin 0.1–0.3 metriä) ja tuulenpuuskat ovat kohtuullisia, minkä vuoksi meririski on matala."
   },
   "sources": [
     {
       "name": "Open-Meteo weather – phuket",
       "url": "https://open-meteo.com/en/docs",
       "status": "success",
-      "retrieved_at": "2026-12-08T07:11:28.398575+00:00",
+      "retrieved_at": "2026-12-08T09:00:34.893328+00:00",
       "used_in_analysis": true
     },
     {
       "name": "Open-Meteo marine – phuket",
       "url": "https://open-meteo.com/en/docs/marine-weather-api",
       "status": "success",
-      "retrieved_at": "2026-12-08T07:11:28.775521+00:00",
+      "retrieved_at": "2026-12-08T09:00:35.273548+00:00",
       "used_in_analysis": true
     },
     {
       "name": "Open-Meteo weather – phi_phi",
       "url": "https://open-meteo.com/en/docs",
       "status": "success",
-      "retrieved_at": "2026-12-08T07:11:28.900078+00:00",
+      "retrieved_at": "2026-12-08T09:00:35.342703+00:00",
       "used_in_analysis": true
     },
     {
       "name": "Open-Meteo marine – phi_phi",
       "url": "https://open-meteo.com/en/docs/marine-weather-api",
       "status": "success",
-      "retrieved_at": "2026-12-08T07:11:29.279630+00:00",
+      "retrieved_at": "2026-12-08T09:00:35.722562+00:00",
       "used_in_analysis": true
     },
     {
       "name": "TMD Phuket – verkkosivun teksti",
       "url": "https://phuketmet.tmd.go.th/th",
       "status": "success",
-      "retrieved_at": "2026-12-08T07:11:29.920164+00:00",
+      "retrieved_at": "2026-12-08T09:00:36.821674+00:00",
       "used_in_analysis": true,
       "note": "Julkaisuaikaa ja varoitusten ajantasaisuutta ei varmistettu"
     },
@@ -82,7 +82,7 @@
       "name": "DMR – maanvyörymäseurannan verkkosivun teksti",
       "url": "https://landslidemonitoring.dmr.go.th/Home/Index",
       "status": "success",
-      "retrieved_at": "2026-12-08T07:11:31.220986+00:00",
+      "retrieved_at": "2026-12-08T09:00:38.088711+00:00",
       "used_in_analysis": true,
       "note": "Sivun teksti haettu; ajantasaisia mittauksia tai varoituksia ei ole vahvistettu"
     }
